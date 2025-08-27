@@ -1,19 +1,7 @@
-# Godot 4+ specific ignores
-.godot/
-*.tmp
-
-# Godot-specific ignores
-.import/
-export.cfg
-export_presets.cfg
-
-# Imported translations (automatically generated from CSV files)
-*.translation
-
-# Mono-specific ignores
-.mono/
-data_*/
-mono_crash.*.json
+# Love2D specific
+*.love
+saves/
+logs/
 
 # System/IDE files
 .DS_Store
@@ -27,5 +15,12 @@ mono_crash.*.json
 build/
 dist/
 *.exe
-*.pck
 *.zip
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Debug files
+*.log
